@@ -1,6 +1,6 @@
 ### ***Topics***
 * [Emoji for Markdown](https://www.webfx.com/tools/emoji-cheat-sheet/)
-* [tmp](https://muziyoshiz.hatenablog.com/entry/2015/08/19/013124)
+* [Temporary](https://github.com/8142/workspace/wiki/Temporary)
 #
 ### [***Home***](https://github.com/8142/workspace/wiki)
 [Self Enlightenment](https://github.com/8142/workspace/wiki/Self-Enlightenment)

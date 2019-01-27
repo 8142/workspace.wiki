@@ -13,11 +13,11 @@ Gitのコマンドをメモしておこう！
 #### リモートからローカルへのアップデート  
 `git pull`  
 #### Appendix  
-`git status` (ローカルリポジトリの状態を確認)
-`git log` (コミットログを確認、終了は"q")
+`git status` (ローカルリポジトリの状態を確認)  
+`git log` (コミットログを確認、終了は"q")  
 `git commit --amend` (コミットログの修正)  
 `git commit --am [コミットログ]` (addとcommitを同時に行う)  
-`git checkout HEAD master`
+`git checkout [ファイル名]`(add前の削除したファイルを戻す)  
 #
 ### Link
 * [Command 1](https://www.yoheim.net/blog.php?q=20140104)

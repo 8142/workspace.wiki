@@ -1,4 +1,12 @@
 一時保存
 * [個人用wiki](https://muziyoshiz.hatenablog.com/entry/2015/08/19/013124)
 * [Markdown記法](https://cartman0.hatenablog.com/entry/2015/03/31/034758)
-* [Compile for Terminal](http://www.ysr.net.it-chiba.ac.jp/data/cc.html)
+* [Compile for Terminal(CMD)](http://www.ysr.net.it-chiba.ac.jp/data/cc.html)
+* [arduino home](http://www.musashinodenpa.com/arduino/ref/)
+* [arduino setting](https://share-lab.net/arduino-helloworld1)
+* [arduino source1](https://ogapsan.com/archives/65)
+* [arduino source2](https://share-lab.net/arduino-led1)
+* [arduino source3](https://ogapsan.com/archives/129)
+* [arduino source4](http://siva.cc.hirosaki-u.ac.jp/usr/koyama/avr/arduinonano.html)
+* [arduino source5](https://share-lab.net/arduino-matome1)
+* [arduino source6](https://share-lab.net/arduino-encoder1)

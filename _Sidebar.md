@@ -12,5 +12,5 @@
 * [Structured Modeling](https://github.com/8142/workspace/wiki/Structured-Modeling)
 #### _Common_
 * Reading English
-* Writing English
+* [Writing English](https://github.com/8142/workspace/wiki/Writing-English)
 * Speaking English

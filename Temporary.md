@@ -1,6 +1,7 @@
 一時保存
 * [個人用wiki](https://muziyoshiz.hatenablog.com/entry/2015/08/19/013124)
 * [Markdown記法](https://cartman0.hatenablog.com/entry/2015/03/31/034758)
+* [絵文字 for Markdown](https://www.webfx.com/tools/emoji-cheat-sheet/)
 * [Compile for Terminal(CMD)](http://www.ysr.net.it-chiba.ac.jp/data/cc.html)
 * [arduino home](http://www.musashinodenpa.com/arduino/ref/)
 * [arduino setting](https://share-lab.net/arduino-helloworld1)

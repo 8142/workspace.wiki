@@ -8,5 +8,3 @@
 ネイピア数eと三角関数sinΘ・cosΘの間に成り立つ関係式で、以下で示される。  
 `e^iΘ = cosΘ + i sinΘ`  ※iは虚数単位  
  
-バージョン管理
-* [Git cmd](https://github.com/8142/workspace/wiki/Git-Command)

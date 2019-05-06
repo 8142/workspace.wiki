@@ -1,19 +1,20 @@
 #### ■改行
 文末に半角スペース×2  
- 
+#  
 #### ■段落
 半角スペース  
- 
+#  
 #### ■ルーラー
 **太いルーラー** `***` `---`、細いルーラー `#`  
 ***
 ---
 #
- 
+
+#  
 #### ■打消し
 `~~test~~`  
 ~~test~~
- 
+#  
 #### ■Code block
 ` ```言語 code ``` `  
  
@@ -31,7 +32,7 @@ test_func()
 | JavaScript  | Makefile     | Markdown | Nginx     |
 | Objective-C | PHP          | Perl     | Python    |
 | Ruby        | SQL          | Shell    | Session   |
-
+#  
 #### ■Task list
 ```
 - [x] Finish my changes

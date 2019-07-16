@@ -10,3 +10,4 @@ Welcome to the workspace wiki! This is a top page.
 * [Literacy](https://github.com/8142/workspace/wiki/Literacy)  
   * [Linear Algebraic Equation](https://github.com/8142/workspace/wiki/Linear-Algebraic-Equation)  
   * [Differential Equation](https://github.com/8142/workspace/wiki/Differential-Equation)  
+* [Study](https://github.com/8142/workspace/wiki/Study)
